@@ -1,0 +1,9 @@
+## Interface: 16001
+## Title: |cffcda552Better|rTell
+## Category: Chat & Communication
+## Notes: /tt (or /targettell) whispers your current target.
+## Author: deface
+## Version: @project-version@
+## IconTexture: Interface\AddOns\BetterTell\icon
+
+BetterTell.lua

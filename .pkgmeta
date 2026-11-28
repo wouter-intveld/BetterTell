@@ -1,0 +1,6 @@
+package-as: BetterTell
+
+ignore:
+  - .luarc.json
+  - .github
+  - art
